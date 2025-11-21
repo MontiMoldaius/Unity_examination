@@ -67,6 +67,7 @@ public class PlatformerMovement : MonoBehaviour
             }
             else
             {
+                animator.SetBool("isJumping", true);
                 // Has jumped. Play jump sound and/or trigger jump animation etc
             }
         }
@@ -74,6 +75,7 @@ public class PlatformerMovement : MonoBehaviour
         else if (wasGrounded == false && isGrounded == true)
         {
             jumpReleased = false;
+            animator.SetBool("isJumping", false);
             // Has landed, play landing sound and trigger landing animation
         }
         wasGrounded = isGrounded;

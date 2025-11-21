@@ -5438,7 +5438,7 @@ GameObject:
   - component: {fileID: 4098099888202371733}
   - component: {fileID: 7354699387883132695}
   m_Layer: 0
-  m_Name: New Tile Palette
+  m_Name: Tilemap_ground
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
